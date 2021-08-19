@@ -15,3 +15,6 @@ URL to AlpineLinux minirootfs download link.
 
 ## `ALPINEPROOT_NO_PULSE`
 A variable that used to not using pulse / not binding pulse sockets. Default is none.
+
+## `ALPINEPROOT_BIND_TMPDIR`
+A variable that used to bind Temporary directory. Default is disabled for security reason.
