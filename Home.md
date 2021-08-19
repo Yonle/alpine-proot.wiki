@@ -38,3 +38,5 @@ rm -rf $HOME/.container
 ./alpine-proot.sh
 ```
 
+## Need help ?
+Our community is ready to help you out. You may check the community at [here](https://github.com/Yonle/alpine-proot/wiki/Community)
