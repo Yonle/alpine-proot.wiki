@@ -20,3 +20,10 @@ A variable that used to not using pulse / not binding pulse sockets. Default is 
 A variable that used to bind Temporary directory. Default is disabled for security reason.
 
 Please notice that if you enable this, PRoot UNIX socket may revealed. So be careful.
+
+## `ALPINEPROOT_PROOT_OPTIONS`
+A variable that used to add another options for [proot](https://proot-me.github.io). By example:
+
+```bash
+ALPINEPROOT_PROOT_OPTIONS="-b /media/mnt" ./main.sh
+```
