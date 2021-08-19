@@ -18,3 +18,5 @@ A variable that used to not using pulse / not binding pulse sockets. Default is 
 
 ## `ALPINEPROOT_BIND_TMPDIR`
 A variable that used to bind Temporary directory. Default is disabled for security reason.
+
+Please notice that if you enable this, PRoot UNIX socket may revealed. So be careful.
