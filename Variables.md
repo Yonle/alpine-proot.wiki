@@ -1,0 +1,17 @@
+## `HOME`
+Path to host home directory. Mainly used to create container directory. Default to `/home`.
+
+## `PREFIX`
+Path to host PREFIX directory. Mainly used to check whenever is [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) is installed or no.
+
+## `TMPDIR`
+Path to host Temporary Directory. Mainly used to check whenever [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) UNIX socket is binded in Temporary Directory or no. Default is `/tmp`.
+
+## `CONTAINER_PATH`
+Path to where alpine container should be stored. Default is `$HOME/.container`
+
+## `CONTAINER_DOWNLOAD_URL` 
+URL to AlpineLinux minirootfs download link. 
+
+## `ALPINEPROOT_NO_PULSE`
+A variable that used to not using pulse / not binding pulse sockets. Default is none.
