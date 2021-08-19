@@ -4,7 +4,7 @@ Here you will find some how-to do a thing in alpine-proot.
 
 For more information related to alpine linux, Please check https://wiki.alpinelinux.org. 
 
-## Usage
+## Script Usage
 ```bash
 ./main.sh [Command to execute]
 ```
@@ -14,3 +14,27 @@ For more information related to alpine linux, Please check https://wiki.alpineli
 * Atleast [Bash](https://www.gnu.org/software/bash/) 5.x installed
 * Atleast [libcurl](https://curl.se/libcurl/) is installed.
 * A working Internet Connection
+
+## Beginner Installation
+Make sure that [bash](https://www.gnu.org/software/bash), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is installed at your host (Main session). Working Network connection is required in order to download Alpine minirootfs.
+
+[PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in your host if you want Sound Support. 
+
+### Installing alpine-proot
+```bash
+curl -Lo alpine-proot.sh git.io/alpine-proot.sh
+
+chmod +x alpine-proot.sh
+```
+
+### Launching alpine-proot
+```bash
+./alpine-proot.sh
+```
+
+### Reinstalling alpine-proot
+```bash
+rm -rf $HOME/.container
+./alpine-proot.sh
+```
+
