@@ -27,3 +27,6 @@ A variable that used to add another options for [proot](https://proot-me.github.
 ```bash
 ALPINEPROOT_PROOT_OPTIONS="-b /media/mnt" ./main.sh
 ```
+
+## `ALPINEPROOT_FORCE`
+Force any action such as run as root anyway.
