@@ -30,3 +30,9 @@ ALPINEPROOT_PROOT_OPTIONS="-b /media/mnt" ./main.sh
 
 ## `ALPINEPROOT_FORCE`
 Force any action such as run as root anyway.
+
+## `ALPINEPROOT_USE_PROOT_RS`
+Use [proot-rs](https://github.com/proot-me/proot-rs) instead of [Plain PRoot](https://github.com/proot-me/proot)
+
+## `ALPINEPROOT_PROOT_PATH`
+Path to where `proot` binary was placed / should executed.
