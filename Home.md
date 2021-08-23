@@ -20,7 +20,14 @@ Options:
 
 If no username is given, assume root.
 ```
-
+### Logging in
+```bash
+./main.sh
+```
+Or
+```
+./main.sh [Username]
+```
 ## Requirement for Installation
 * Atleast [PRoot](https://proot-me.github.io) v5+ is installed in your host
 * Atleast [Bash](https://www.gnu.org/software/bash/) 5.x installed
