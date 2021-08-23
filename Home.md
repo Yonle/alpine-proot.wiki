@@ -5,7 +5,7 @@ Here you will find some how-to do a thing in alpine-proot.
 For more information related to alpine linux, Please check https://wiki.alpinelinux.org. 
 
 ## Script Usage
-```bash
+```
 ./main.sh -h
 Usage: su [options] [-] [username [args]]
 
