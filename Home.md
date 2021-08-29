@@ -30,8 +30,7 @@ Or
 ```
 ## Requirement for Installation
 * Atleast [PRoot](https://proot-me.github.io) v5+ is installed in your host
-* Atleast [Bash](https://www.gnu.org/software/bash/) 5.x installed
-* Atleast [libcurl](https://curl.se/libcurl/) is installed.
+* Atleast [curl](https://curl.se) is installed.
 * A working Internet Connection
 
 ## Beginner Installation
