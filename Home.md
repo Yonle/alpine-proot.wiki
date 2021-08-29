@@ -34,7 +34,7 @@ Or
 * A working Internet Connection
 
 ## Beginner Installation
-Make sure that [bash](https://www.gnu.org/software/bash), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is installed at your host (Main session). Working Network connection is required in order to download Alpine minirootfs.
+Make sure that [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is installed at your host (Main session). Working Network connection is required in order to download Alpine minirootfs.
 
 [PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in your host if you want Sound Support. 
 
