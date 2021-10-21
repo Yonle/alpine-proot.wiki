@@ -29,12 +29,13 @@ Or
 ./main.sh [username]
 ```
 ## Requirement for Installation
+* [Bash](https://www.gnu.org/software/bash/) is required.
 * Atleast [PRoot](https://proot-me.github.io) v5+ is installed in your host
 * Atleast [curl](https://curl.se) is installed.
 * A working Internet Connection
 
 ## Beginner Installation
-[Bash](https://www.gnu.org/software/bash/), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is required at your host (Main session). Working Network connection is required in order to download Alpine minirootfs.
+[Bash](https://www.gnu.org/software/bash/), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is required. Working Network connection is required in order to download Alpine minirootfs.
 
 [PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in your host if you want Sound Support. 
 
