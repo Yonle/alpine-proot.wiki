@@ -39,3 +39,6 @@ Path to where `proot` binary was placed / should executed.
 
 ## `ALPINEPROOT_RC_PATH`
 Path to .alpineprootrc file. Default is `~/.alpineprootrc`
+
+## `ALPINEPROOT_KERNEL_RELEASE`
+A variable to fake Kernel Release number. Default is `6.0.0+`
