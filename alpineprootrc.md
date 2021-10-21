@@ -7,7 +7,7 @@ Docs can found at [Environment Variables](https://github.com/Yonle/alpine-proot/
 ## Example of `.alpineprootrc`
 ```sh
 # .alpineprootrc can written in dash.
-echo Hi! I'm starting up....
+echo "Hi! I'm starting up...."
 
 ALPINEPROOT_PROOT_OPTIONS="-b /media/usb:/media/cdrom"
 ALPINEPROOT_NO_PULSE=1
