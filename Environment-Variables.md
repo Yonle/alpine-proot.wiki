@@ -36,3 +36,6 @@ Use [proot-rs](https://github.com/proot-me/proot-rs) instead of [Plain PRoot](ht
 
 ## `ALPINEPROOT_PROOT_PATH`
 Path to where `proot` binary was placed / should executed.
+
+## `ALPINEPROOT_RC_PATH`
+Path to .alpineprootrc file. Default is `~/.alpineprootrc`
