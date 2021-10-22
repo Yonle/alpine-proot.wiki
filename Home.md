@@ -53,7 +53,7 @@ chmod +x alpine-proot.sh
 
 ### Reinstalling alpine-proot
 ```bash
-rm -rf $HOME/.container
+rm -rf $HOME/.alpinelinux_container
 ./alpine-proot.sh
 ```
 
