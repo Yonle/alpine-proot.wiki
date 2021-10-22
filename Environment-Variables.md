@@ -8,7 +8,7 @@ Path to host PREFIX directory. Mainly used to check whenever is [PulseAudio](htt
 Path to host Temporary Directory. Mainly used to check whenever [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) UNIX socket is binded in Temporary Directory or no. Default is `/tmp`.
 
 ## `CONTAINER_PATH`
-Path to where alpine container should be stored. Default is `$HOME/.container`
+Path to where alpine container should be stored. Default is `$HOME/.alpinelinux_container`
 
 ## `CONTAINER_DOWNLOAD_URL` 
 URL to AlpineLinux minirootfs download link. 
