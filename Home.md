@@ -1,7 +1,3 @@
-
-Welcome to the alpine-proot wiki!
-Here you will find some how-to do a thing in alpine-proot.
-
 For more information related to alpine linux, Please check https://wiki.alpinelinux.org. 
 
 ## Script Usage
@@ -28,34 +24,9 @@ Or
 ```
 ./main.sh [username]
 ```
-## Requirement for Installation
-* [Bash](https://www.gnu.org/software/bash/) is required.
-* Atleast [PRoot](https://proot-me.github.io) v5+ is installed in your host
-* Atleast [curl](https://curl.se) is installed.
-* A working Internet Connection
-
-## Beginner Installation
-[Bash](https://www.gnu.org/software/bash/), [curl](https://curl.se), and [PRoot](https://proot-me.github.io) is required. Working Network connection is required in order to download Alpine minirootfs.
-
-[PulseAudio](https://en.wikipedia.org/wiki/PulseAudio) may required in your host if you want Sound Support. 
-
-### Installing alpine-proot
-```bash
-curl -Lo alpine-proot.sh git.io/alpine-proot.sh
-
-chmod +x alpine-proot.sh
-```
-
-### Launching alpine-proot
-```bash
-./alpine-proot.sh
-```
 
 ### Reinstalling alpine-proot
 ```bash
 rm -rf $HOME/.alpinelinux_container
 ./alpine-proot.sh
 ```
-
-## Need help ?
-Our community is ready to help you out. You may check the community at [here](https://github.com/Yonle/alpine-proot/wiki/Community)
