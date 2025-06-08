@@ -27,6 +27,6 @@ Or
 
 ### Reinstalling alpine-proot
 ```bash
-rm -rf $HOME/.alpinelinux_container
+rm -rf $HOME/.alpinelinux_container $HOME/.alpineproot_launchpad
 ./alpine-proot.sh
 ```
