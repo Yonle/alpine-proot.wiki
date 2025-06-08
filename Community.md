@@ -1,4 +1,4 @@
 ## Available Community
+* Discord: https://discord.gg/GkGSpNEtDU
 * Telegram: https://t.me/yonlecoder
-
-Rules of our community can check at [here.](https://telegra.ph/Community-Rules-07-30)
+* IRC: #yonle at irc.lecturify.net or irc.libera.chat
