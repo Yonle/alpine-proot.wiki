@@ -30,7 +30,7 @@ Force any action such as run as root anyway.
 Path to `.alpineprootrc` file. Default is `$HOME/.alpineprootrc`
 
 ## `ALPINEPROOT_KERNEL_RELEASE`
-A variable to fake Kernel Release number. Default is `6.0.0+`
+A variable to fake Kernel Release number. Default is `6.14.0-ap`
 
 **Notice**: You will need to rebuild launchpad to apply this effect by removing the launchpad file.
 
